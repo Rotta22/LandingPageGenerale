@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROTTA22 — La cura dei legami | Tarologia relazionale a Padova</title>
+<meta name="description" content="ROTTA22 — Tarologia relazionale a Padova. Il Tarocco di Marsiglia come specchio psicologico, non come predizione. Un tarologo formato nella tradizione Camoin-Jodorowsky e una psicoterapeuta iscritta all'Ordine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;680;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blu: #1e3a5f;
+    --blu-notte: #16293f;
+    --azzurro: #a9c0d6;
+    --azzurro-chiaro: #dce7f0;
+    --senape: #c9982c;
+    --senape-chiara: #e7c86a;
+    --rosso: #b3282d;
+    --avorio: #faf6ee;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 19px;
+    line-height: 1.65;
+    color: var(--blu-notte);
+    background: var(--avorio);
+  }
+
+  ::selection { background: var(--senape); color: var(--blu-notte); }
+
+  /* ---------- HERO CON BANNER ---------- */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 4rem 1.5rem;
+    background-image: linear-gradient(rgba(22, 41, 63, 0.35), rgba(22, 41, 63, 0.72)), url('img/banner.jpg');
+    background-size: cover;
+    background-position: center 40%;
+    color: var(--azzurro-chiaro);
+  }
+
+  .marchio {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-weight: 680;
+    font-size: clamp(4.5rem, 15vw, 9rem);
+    line-height: 1;
+    color: var(--senape);
+    user-select: none;
+    text-shadow: 0 2px 24px rgba(22, 41, 63, 0.55);
+  }
+
+  .marchio .due-specchiato {
+    display: inline-block;
+    transform: scaleX(-1);
+  }
+
+  .hero .nome {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 0.95rem;
+    letter-spacing: 0.45em;
+    text-transform: uppercase;
+    margin-top: 2rem;
+    color: var(--azzurro-chiaro);
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    font-size: clamp(2rem, 5.5vw, 3.4rem);
+    margin-top: 2.6rem;
+    letter-spacing: 0.01em;
+    text-shadow: 0 1px 16px rgba(22, 41, 63, 0.6);
+  }
+
+  .hero .payoff {
+    max-width: 32em;
+    margin-top: 1.5rem;
+    font-size: clamp(1.05rem, 2.4vw, 1.25rem);
+    font-style: italic;
+    color: var(--azzurro-chiaro);
+    text-shadow: 0 1px 12px rgba(22, 41, 63, 0.65);
+  }
+
+  .hero .luogo {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    margin-top: 2.8rem;
+    color: var(--senape-chiara);
+  }
+
+  .freccia {
+    position: absolute;
+    bottom: 2.2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--azzurro-chiaro);
+    font-size: 1.4rem;
+    text-decoration: none;
+    animation: giu 2.4s ease-in-out infinite;
+  }
+
+  @keyframes giu {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50%      { transform: translateX(-50%) translateY(8px); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .freccia { animation: none; }
+    html { scroll-behavior: auto; }
+  }
+
+  /* ---------- STRUTTURA COMUNE ---------- */
+  section { padding: 5.5rem 1.5rem; }
+
+  .contenuto { max-width: 680px; margin: 0 auto; }
+
+  .etichetta {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--rosso);
+    margin-bottom: 1.4rem;
+  }
+
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 680;
+    font-size: clamp(1.7rem, 4vw, 2.4rem);
+    line-height: 1.2;
+    margin-bottom: 1.6rem;
+    color: var(--blu);
+  }
+
+  p + p { margin-top: 1.1em; }
+
+  .rilievo { font-style: italic; }
+
+  /* ---------- QUATTRO PAROLE ---------- */
+  .parole {
+    background: var(--blu);
+    color: var(--azzurro-chiaro);
+  }
+
+  .parole .griglia {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 3rem 2.5rem;
+    text-align: center;
+  }
+
+  .parola h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 680;
+    font-size: 1.7rem;
+    color: var(--senape);
+    margin-bottom: 0.6rem;
+  }
+
+  .parola p {
+    font-size: 1rem;
+    color: var(--azzurro);
+  }
+
+  /* ---------- MANIFESTO ---------- */
+  .manifesto { background: var(--azzurro-chiaro); }
+
+  .manifesto .no-lista {
+    margin: 2rem 0;
+    padding-left: 0;
+    list-style: none;
+  }
+
+  .manifesto .no-lista li {
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--azzurro);
+    font-size: 1.08rem;
+  }
+
+  .manifesto .no-lista li:first-child { border-top: 1px solid var(--azzurro); }
+
+  .manifesto .no-lista strong {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--rosso);
+    display: block;
+    margin-bottom: 0.2rem;
+  }
+
+  /* ---------- BIO ---------- */
+  .bio-blocco {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 2.2rem;
+    align-items: start;
+  }
+
+  .bio-blocco + .bio-blocco { margin-top: 4.5rem; }
+
+  .bio-foto {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--senape);
+  }
+
+  @media (max-width: 620px) {
+    .bio-blocco { grid-template-columns: 1fr; }
+    .bio-foto { margin: 0 auto; }
+    .bio-testo { text-align: left; }
+    .bio-blocco .ruolo, .bio-blocco h3 { text-align: center; }
+  }
+
+  .bio-blocco .ruolo {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--senape);
+    margin-bottom: 0.4rem;
+  }
+
+  .bio-blocco h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 680;
+    font-size: 1.9rem;
+    margin-bottom: 1.2rem;
+    color: var(--blu);
+  }
+
+  .apertura {
+    font-size: 1.22rem;
+    font-style: italic;
+    color: var(--blu);
+  }
+
+  /* ---------- SERVIZIO ---------- */
+  .servizio { background: var(--blu-notte); color: var(--azzurro-chiaro); }
+
+  .servizio h2 { color: var(--azzurro-chiaro); }
+
+  .servizio .citazione {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.3rem, 3.2vw, 1.8rem);
+    font-weight: 500;
+    font-style: italic;
+    color: var(--senape-chiara);
+    border-left: 3px solid var(--rosso);
+    padding-left: 1.4rem;
+    margin: 2.2rem 0;
+    line-height: 1.45;
+  }
+
+  .servizio p { color: var(--azzurro); }
+
+  .servizio .chiusura { color: var(--azzurro-chiaro); }
+
+  /* ---------- CONTATTI ---------- */
+  .contatti { background: var(--avorio); text-align: center; }
+
+  .contatti .marchio-piccolo {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-weight: 680;
+    font-size: 3.4rem;
+    color: var(--senape);
+    line-height: 1;
+    margin-bottom: 1.6rem;
+    user-select: none;
+  }
+
+  .contatti .marchio-piccolo .due-specchiato {
+    display: inline-block;
+    transform: scaleX(-1);
+  }
+
+  .contatti .indirizzo {
+    font-size: 1.15rem;
+    margin-bottom: 2.2rem;
+  }
+
+  .contatti .social {
+    display: flex;
+    justify-content: center;
+    gap: 2.4rem;
+    flex-wrap: wrap;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+  }
+
+  .contatti .social a {
+    color: var(--blu);
+    text-decoration: none;
+    border-bottom: 1.5px solid var(--rosso);
+    padding-bottom: 2px;
+    transition: color 0.2s ease;
+  }
+
+  .contatti .social a:hover,
+  .contatti .social a:focus-visible {
+    color: var(--rosso);
+  }
+
+  .contatti .social a:focus-visible {
+    outline: 2px solid var(--rosso);
+    outline-offset: 4px;
+  }
+
+  footer {
+    background: var(--blu-notte);
+    color: var(--azzurro);
+    text-align: center;
+    padding: 1.8rem 1.5rem;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== HERO ==================== -->
+<header class="hero">
+  <div class="marchio" aria-hidden="true"><span class="due-specchiato">2</span><span>2</span></div>
+  <div class="nome">Rotta Ventidue</div>
+  <h1>La cura dei legami</h1>
+  <p class="payoff">Le carte non predicono il futuro. Ti restituiscono il presente — quello che non riesci ancora a guardare.</p>
+  <div class="luogo">Tarologia relazionale · Padova</div>
+  <a class="freccia" href="#chi-siamo" aria-label="Scorri verso il contenuto">↓</a>
+</header>
+
+<!-- ==================== CHI SIAMO ==================== -->
+<section id="chi-siamo">
+  <div class="contenuto">
+    <div class="etichetta">Chi siamo</div>
+    <h2>Due sguardi, uno specchio</h2>
+    <p>ROTTA22 nasce dall'incontro tra due discipline: la tarologia e la psicologia.</p>
+    <p>Non è un servizio di divinazione. È uno spazio di lavoro sui legami — quelli che ci nutrono, quelli che ci bloccano, quelli che continuiamo a ripetere senza capire perché.</p>
+    <p>Il Tarocco di Marsiglia è la nostra mappa. Non dice cosa accadrà. <span class="rilievo">Mostra la struttura di quello che sta già accadendo, e dove sei tu dentro quella struttura.</span></p>
+  </div>
+</section>
+
+<!-- ==================== QUATTRO PAROLE ==================== -->
+<section class="parole">
+  <div class="griglia">
+    <div class="parola">
+      <h3>Specchio</h3>
+      <p>Non leggiamo il destino. Leggiamo te.</p>
+    </div>
+    <div class="parola">
+      <h3>Legami</h3>
+      <p>Quello che ti tiene. Quello che ti trattiene.</p>
+    </div>
+    <div class="parola">
+      <h3>Amore</h3>
+      <p>La domanda che porti, qualunque nome le dai.</p>
+    </div>
+    <div class="parola">
+      <h3>Scelta</h3>
+      <p>Alla fine c'è sempre un movimento possibile.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== MANIFESTO ==================== -->
+<section class="manifesto">
+  <div class="contenuto">
+    <div class="etichetta">Perché ROTTA22 è diverso</div>
+    <h2>La dignità che i tarocchi meritano</h2>
+    <p>I tarocchi hanno una storia nobile e una reputazione pessima. Non per colpa delle carte — per colpa di chi le ha usate per vendere certezze che non esistono.</p>
+    <p>Noi abbiamo scelto la strada opposta.</p>
+    <ul class="no-lista">
+      <li><strong>Nessuna previsione</strong> Il futuro non è scritto nelle carte. Il presente sì, ed è lì che si lavora.</li>
+      <li><strong>Nessun rituale</strong> Niente malocchio, niente talismani, niente paura venduta a rate.</li>
+      <li><strong>Nessuna dipendenza</strong> Il nostro lavoro è riuscito quando non hai più bisogno di tornare.</li>
+    </ul>
+    <p>Un tarologo formato in una tradizione rigorosa. Una psicoterapeuta iscritta all'Ordine. Un metodo dichiarato, verificabile, serio.</p>
+    <p class="rilievo">Per chi ama i tarocchi e l'esoterismo, ma è stanco di doversi vergognare di questa passione: questo è il posto dove la tarologia viene trattata con la dignità che merita.</p>
+  </div>
+</section>
+
+<!-- ==================== BIO ==================== -->
+<section>
+  <div class="contenuto">
+    <div class="etichetta">Le persone</div>
+
+    <div class="bio-blocco">
+      <img class="bio-foto" src="img/loris.jpg" alt="Loris, tarologo e counselor">
+      <div class="bio-testo">
+        <div class="ruolo">Tarologo · Counselor</div>
+        <h3>Loris</h3>
+        <p class="apertura">Il mondo dei tarocchi è pieno di promesse. Ritorni garantiti, futuri rivelati, destini a pagamento. Io faccio un altro mestiere.</p>
+        <p>Sono tarologo e counselor, formato nella tradizione Camoin-Jodorowsky del Tarocco di Marsiglia — la scuola che ha restituito alle carte il loro rigore simbolico — e in mediazione corporea bioenergetica (S.I.A.B.).</p>
+        <p>Le carte, nelle mie mani, non predicono: leggono. Sono uno strumento di precisione, non un oracolo da fiera. Se cerchi qualcuno che ti dica cosa accadrà, non sono la persona giusta. Se vuoi capire cosa sta già accadendo — e perché continua ad accadere — allora sì, parliamone.</p>
+      </div>
+    </div>
+
+    <div class="bio-blocco">
+      <img class="bio-foto" src="img/simona.jpg" alt="Simona Tatini, psicologa e psicoterapeuta">
+      <div class="bio-testo">
+        <div class="ruolo">Psicologa · Psicoterapeuta</div>
+        <h3>Simona Tatini</h3>
+        <p class="apertura">La mia presenza in ROTTA22 è una dichiarazione di metodo: qui il simbolico incontra il clinico, e nessuno dei due finge di essere l'altro.</p>
+        <p>Psicologa e psicoterapeuta, indirizzo interazionista ad approccio narrativo. Iscritta all'Ordine degli Psicologi del Veneto, n. 7118.</p>
+        <p>Lavoro con le storie che le persone si raccontano — e con quelle che potrebbero raccontarsi. Custodisco la cornice: che lo spazio sia protetto, che il processo sia serio, che quello che si apre venga anche accompagnato.</p>
+        <p class="rilievo">È la differenza tra una suggestione e un percorso.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SERVIZIO ==================== -->
+<section class="servizio">
+  <div class="contenuto">
+    <div class="etichetta">La consultazione</div>
+    <h2>Un incontro. Una domanda vera.</h2>
+    <div class="citazione">Non ti diremo se lui tornerà.<br>Ti aiuteremo a capire perché continui a chiederlo.</div>
+    <p>La consultazione è uno spazio protetto dove la domanda che porti viene accolta, aperta, restituita. Le carte non chiudono: aprono.</p>
+    <p>Loris conduce la lettura tarologica: la struttura simbolica, il corpo, l'ascolto del presente. Simona presidia la cornice psicologica: il senso narrativo, la sicurezza del processo, il lavoro clinico dove serve.</p>
+    <p>Due competenze distinte, un unico spazio. Nessuna confusione di ruoli: la tarologia non è terapia, e la terapia non è divinazione. Ma insieme, nello stesso luogo, possono fare qualcosa che da sole non farebbero.</p>
+    <p class="rilievo chiusura">Alla fine dell'incontro non avrai una risposta. Avrai una direzione.</p>
+  </div>
+</section>
+
+<!-- ==================== CONTATTI ==================== -->
+<section class="contatti" id="contatti">
+  <div class="marchio-piccolo" aria-hidden="true"><span class="due-specchiato">2</span><span>2</span></div>
+  <div class="etichetta" style="text-align:center;">Contatti</div>
+  <p class="indirizzo">ROTTA22 — Rotta Ventidue<br>Via T. Aspetti 44, Padova</p>
+  <div class="social">
+    <a href="https://www.instagram.com/rotta22_tw" target="_blank" rel="noopener">Instagram — @rotta22_tw</a>
+    <a href="https://www.tiktok.com/@rotta22" target="_blank" rel="noopener">TikTok — @rotta22</a>
+  </div>
+</section>
+
+<footer>
+  ROTTA22 · Rotta Ventidue — Padova
+</footer>
+
+</body>
+</html>
